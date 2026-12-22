@@ -1,0 +1,10 @@
+name: ara3803
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Listening Log — local diary of barriers and wins in screen reading with a timeline (ARA 3803, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3803:
+    main: src/main.cr
